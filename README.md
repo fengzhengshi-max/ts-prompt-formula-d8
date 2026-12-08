@@ -6,7 +6,7 @@ coding agent to generate a clean, zero-bug TypeScript app in one shot.
 
 ## The formula
 
-> You are a senior TypeScript engineer. Build [APP]: [FEATURE], using [STACK]. Hard rules, non-negotiable: strict TypeScript — no any, no as-casts, no ts-ignore, no non-null assertions; every error handled explicitly, no empty catch, no unhandled rejection; every public function gets unit tests including edge cases. Work in order: plan the files, build the smallest working slice, then run the build, lint and tests and fix until all three are green. Before you call it done, prove it: paste the build, lint and test output, list every file changed, and give the exact commands to run [APP]. A failing gate is never reported as done.
+> You are a senior TypeScript engineer. Build [APP]: [FEATURE], using [STACK]. Hard rules, non-negotiable: strict TypeScript — no any, no as-casts, no ts-ignore, no non-null assertions; every error handled explicitly, no empty catch, no unhandled rejection; every public function gets unit tests including edge cases. Work in order: plan the files, build the smallest working slice, then run npm run build (tsc --noEmit), npm run lint and npm test, fixing until all three are green. Then re-read your diff for type holes and dead code. Before you call it done, prove it: paste the build, lint and test output, list every file changed, and give the exact commands to run [APP]. A failing gate is never reported as done.
 
 ## Why it would win a Monday sprint
 
